@@ -1,0 +1,4 @@
+Dataset: scikit-learn Wine recognition dataset (load_wine)
+Rows: 178
+Numeric chemical features: 13
+Classes: 3
